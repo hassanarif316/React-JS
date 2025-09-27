@@ -1,0 +1,15 @@
+.home-container {
+    height: 100vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f8ff;
+  }
+  
+  h1 {
+    font-size: 50px;
+    
+    color: purple;
+    text-align: center;
+  }
+  
