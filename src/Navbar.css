@@ -1,0 +1,39 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #2c3e50, #34495e);
+    padding: 15px 40px;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    border-bottom: 3px solid #1abc9c;
+  }
+  
+  .navbar-logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #1abc9c;
+  }
+  
+  .navbar-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+  }
+  
+  .navbar-links li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    padding: 6px 10px;
+    border-radius: 5px;
+  }
+  
+  .navbar-links li a:hover {
+    background-color: #1abc9c;
+    color: black;
+  }
+  
