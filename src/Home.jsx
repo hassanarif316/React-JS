@@ -5,37 +5,31 @@ import Navbar from "./Navbar";
 
 
 function Home() {
-  return (
-    <div>
-      <Navbar />
-      <div className="home-container">
-        <div>
-          <h1>Student Portal</h1>
-          <hr />
-          <br />
+  const students = [
+    { name: "Hassan Arif", roll: "0414", course: "Web Development", department: "Computer Science" },
+    { name: "Ali Ahmed", roll: "0415", course: "Web Development", department: "Computer Science" },
+    { name: "Usman Ahmed", roll: "0416", course: "Web Development", department: "Computer Science" },
+    { name: "Sarim Khan", roll: "0909", course: "Web Development", department: "Computer Science" },
+    { name: "Bilal Hussain", roll: "1111", course: "Web Development", department: "Computer Science" }
+  ];
 
+  return (
+    <div className="home">
+      <h1>Welcome to Student Portal</h1>
+
+      
+      <div className="card-container">
+        {students.map((student, index) => (
           <Card
-            name="Hassan Arif"
-            roll="0414"
-            course="Web Development"
-            department="Computer Science"
+            key={index}
+            name={student.name}
+            roll={student.roll}
+            course={student.course}
+            department={student.department}
           />
-           <Card
-            name="Haris Ali"
-            roll="0415"
-            course="Web Development"
-            department="Computer Science"
-          />
-           <Card
-            name="Babar Azam"
-            roll="0416"
-            course="Web Development"
-            department="Computer Science"
-          />
-        </div>
+        ))}
       </div>
     </div>
-    
   );
 }
 
